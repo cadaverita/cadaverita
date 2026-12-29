@@ -12,11 +12,6 @@
 
 𝕿𝖍𝖊 𝕸𝖆𝖓𝖎𝖋𝖊𝖘𝖙𝖔 📜  
 B.Sc in Computer Science and infinite curiosity guides me through blending robust systems engineering with immersive aesthetics. My work spans the technological spectrum, bridging low-level architecture with modern interactive media. Stay tuned to see them published soon!  
-𝕮𝖚𝖗𝖗𝖊𝖓𝖙 𝕺𝖕𝖚𝖘: 𝕻𝖆𝖗𝖆𝖌𝖔𝖓 🎮  
-Project: Paragon is an in-development ARG-based multi-genre game.  
-    The Lore: Features over 60 hours of cinematic gameplay, adapting a novel I have been writing for a decade.  
-    The Architecture: The genre dynamically switches based on shifting point-of-view mechanics across multiple characters.  
-    The ARG Integration: Implements real-world encryption and decryption puzzles, out-of-game interactions, and community-driven solving processes.
 
 𑄝੭ &nbsp;I'm currently working on **revitalzing and publishing all my previous projects! Alongside my lifelong goal of building a project in all single-letter languages**  
 .✦ ݁˖ &nbsp;I'm looking to collaborate on **anything open source**  
